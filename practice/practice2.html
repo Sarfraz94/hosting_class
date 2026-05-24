@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div>
+        <h1> Login  form</h1>
+    </div>
+    <div>
+        <form action="">
+            <table>
+                <tr>
+                    <td><label for="Username"> User Name:</label></td>
+                    <td><input type="text" placeholder="Full name" id="Username" name="username" required></td>
+                </tr>
+                <tr>
+                    <td><label for="Password">Password:</label></td>
+                    <td> <input type="password" id="Password" placeholder="########" name="password" title="use at lesat one captital one small letter and also  use special symbol at least 8 charaterss" pattern="^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[!#%]){8,}$" required></td>
+                </tr>
+                <tr>
+                    
+                    <td><button type="submit">Submit</button></td>
+                </tr>
+                <tr>
+                    <td><p>password reset:</p></td>
+                    <td><a href="#">Password reset</a></td>
+                </tr>
+            </table>
+        </form>
+    </div>
+</body>
+</html>

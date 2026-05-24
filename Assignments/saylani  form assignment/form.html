@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+</head>
+<body>
+    <div align="center">
+        <img src="https://saylaniwelfareusa.com/static/media/logo_saylaniwelfareusa.22bf709605809177256c.png" alt="Saylani Foundation" width="500">
+    </div> 
+    <h1 align="center">&emsp;Saylani Online Academy</h1>
+    <div>
+        <form action="./welcom.html" method="get">
+          <table bgcolor="#D3D3D3" align="center" width="38%" cellspacing="10">
+              <thead >
+                <th align="center" colspan="4"><h2>&nbsp;&nbsp;&emsp; Student Registration Form</h2></th>
+              </thead>
+             <tbody>
+                 <tr>
+                    <td><label for="name"> <strong>&nbsp;&nbsp;Name:</strong></label></td>
+                    <td><input type="text" id="name" required name="full name"  placeholder="Name" size="38"></td>
+                 </tr>
+                 <tr>
+                    <td><label for="fathername"><strong>&nbsp;&nbsp;Father Name:</strong></label></td>
+                    <td><input type="text" id="fathername" required name="father name" placeholder="Father Name" size="38"></td>
+                 </tr>
+                 <tr>
+                    <td><label for="pass"><strong>&nbsp;&nbsp;Password:</strong></label></td>
+                    <td><input type="password" id="pass" required name="password" size="38" placeholder="********" pattern="^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[@#$%&.]).{8,}$" title="Follow the pattern you should use at least one small, capital and one special symbol letters min 8 letters"></td>
+                 </tr>
+                 <tr>
+                    <td><label for="add"><strong>&nbsp;&nbsp;Address:</strong></label></td>
+                    <td><textarea name="address" id="add" cols="36" rows="5" required placeholder="Address"></textarea></td>
+                 </tr>
+                 <tr>
+                    <td><strong>&nbsp;&nbsp;Gender:</strong></td>
+                    <td>
+                        <input type="radio" name="gender" id="male" value="male" required >
+                        <label for="male">Male</label>
+                        <input type="radio" name="gender" id="female" value="female" required>
+                        <label for="female">Female</label>
+                    </td>
+                 </tr>
+                 <tr>
+                    <td><strong>&nbsp;&nbsp;Language:</strong></td>
+                    <td>
+                        <input type="checkbox" name="language" id="ur" value="urdu">
+                        <label for="ur">Urdu</label>
+                        <input type="checkbox" name="language" id="eng" value="english">
+                        <label for="eng">English</label>
+                        <input type="checkbox" name="language" id="arab" value="arabic">
+                        <label for="arab">Arabic</label>
+                        <input type="checkbox" name="language" id="ch"  value="chines">
+                        <label for="ch">Chines</label>
+                    </td>
+                 </tr>
+                 <tr>
+                    <td><label for="dob"><strong>&nbsp;&nbsp;DOB:</strong></label></td>
+                    <td> <input type="date" name="dob" id="dob" required></td>
+                 </tr>
+                 <tr>
+                    <td><label for="mail"><strong>&nbsp;&nbsp;Email Id:</strong></label></td>
+                    <td> <input type="email" name="mail" id="mail" required placeholder="Email Id" size="38"></td>
+                 </tr>
+                 <tr>
+                    <td><label for="mno"><strong>&nbsp;&nbsp;Mobile Number:</strong></label></td>
+                    <td> <input type="tel" name="phone number" id="mno" required placeholder="Mobile Number" pattern="^03[0-9]{9}$" title="Enter valid Pakistan number e.g 03XXXXXXXXX"></td>
+                 </tr>
+                 <tr>
+                    <td><label for="city"><strong>&nbsp;&nbsp;City:</strong></label></td>
+                    <td>
+                        <select name="city" id="city" required>
+                            <option value="not select" selected disabled>Select Your City</option>
+                            <option value="hyderabad">Hyderabad</option>
+                            <option value="karachi">karachi</option>
+                            <option value="Larkana">Larkana</option>
+                            <option value="Sukkur">Sukkur</option>
+                        </select>
+                    </td>
+                 </tr>
+                 <tr>
+                    <td><label for="hobbies"><strong>&nbsp;&nbsp;Hobbies:</strong></label></td>
+                    <td>
+                        <select name="hobbies" id="hobbies" multiple>
+                            <option value="Cricket">Cricket</option>
+                            <option value="Footbal">Footbal</option>
+                            <option value="Hokey">Hokey</option>
+                            <option value="Tennis">Tennis</option>
+                        </select>
+                    </td>
+                 </tr>
+                 <tr>
+                    <td><label for="pic"><strong>&nbsp;&nbsp;Picture Upload:</strong></label></td>
+                    <td>
+                     <input type="file" name="picture" id="pic" required>
+                     <input type="submit" value="upload" >
+                  </td>
+                 </tr>
+
+             </tbody>
+             <tfoot>
+               <tr>
+                    <td align="center" colspan="2" ><input type="submit" value="Submit Form"></td>
+                 </tr>
+             </tfoot>
+
+            </table>
+
+        </form>
+    </div>
+</body>
+</html>

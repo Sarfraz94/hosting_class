@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Signup page</title>
+</head>
+
+<body bgcolor="lightgray">
+
+    <center>
+
+        <h1>
+            <font color="darkblue">Welcome to Sign Up Here 😊</font>
+        </h1>
+
+        <hr width="40%">
+
+        <form action="./login.html" method="post">
+
+
+            <label for="name"><b><font color="darkred">Name:</font></b></label>
+            <input type="text" id="name" placeholder="Enter full name" required size="20">
+            <br><br>
+
+            <label for="cnic"><b><font color="darkred">CNIC No:</font></b></label>
+            <input type="text" id="cnic" required pattern="^[0-9]{5}-[0-9]{7}-[0-9]{1}$"
+                placeholder="54567-4678667-6"
+                title="Please follow format 12345-1234567-1"
+                size="18">
+            <br><br>
+
+            <label for="dob"><b><font color="darkred">Date of Birth:</font></b></label>
+            <input type="date" id="dob" required>
+            <br><br>
+
+            <label for="mail"><b><font color="darkred">Email:</font></b></label>
+            <input type="email" id="mail" required placeholder="example@gmail.com">
+            <br><br>
+
+            <label for="pass"><b><font color="darkred">Password:</font></b></label>
+            <input type="password" id="pass" required
+                pattern="^(?=.*\d)(?=.*[a-z])(?=.*[A-Z])(?=.*[@#$%^&+=!]).{8,}$"
+                placeholder="Soomro#66"
+                title="Example: Soomro#66"
+                size="16">
+            <br><br>
+
+            <button type="submit">
+                <font color="green"><b>Sign Up</b></font>
+            </button>
+        </form>
+
+        <br>
+
+        <p>
+            <font color="black">
+                Already have an account?
+                <a href="./login.html">Login Here</a>
+            </font>
+        </p>
+
+    </center>
+
+</body>
+</html>
